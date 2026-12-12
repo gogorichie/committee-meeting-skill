@@ -13,7 +13,7 @@ Produce concise, useful minutes for the organization and meeting identified in t
 2. Use the agenda for the meeting date, committee name, section order, and next meeting. Use the transcript for what actually happened. Prefer the user's latest explicit correction over either source.
 3. Identify the actual presiding officer separately from the committee chair. Record a chair as present even when another person led the meeting.
 4. Record attendance, late arrivals, opening business, approval of prior minutes, motions, decisions, assignments, and adjournment when supported. Include prayer, devotion, or other traditions only when they actually occurred or the agenda calls for them.
-5. Read [references/format.md](references/format.md) for the approved organization, visual specifications, and examples. Do not assume a church, property committee, particular organization, attendee roster, or meeting tradition. Obtain names and roles from the current sources and confirmed user corrections.
+5. Read [references/format.md](references/format.md) for the minutes structure, visual specifications, and examples. Do not assume a church, property committee, particular organization, attendee roster, or meeting tradition. Obtain names and roles from the current sources and confirmed user corrections.
 
 ## Write the minutes
 
