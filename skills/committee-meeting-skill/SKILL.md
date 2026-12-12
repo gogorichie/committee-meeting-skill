@@ -35,7 +35,7 @@ Produce concise, useful minutes for the organization and meeting identified in t
 2. Apply the typography and layout in the format reference. Keep titles and headings black and remove inherited decorative title borders.
 3. Render and visually inspect the pages. Fix overflow, blank pages, clipped text, and awkward breaks before delivery.
 4. On a correction, change the requested facts and any now-stale uncertainty notes while preserving other content. Apply later time corrections consistently, including adjournment.
-5. Save generated documents through the available persistent file workflow. Preserve the same document identity on edits. Do not publish actual meeting records to a code repository unless specifically asked.
+5. Save the DOCX where the user can open it: a downloadable file in chat apps, or the working directory (or a path the user names) in coding agents. Keep the same file name and document when revising. Do not publish actual meeting records to a code repository unless specifically asked.
 6. Return a short completion message and the document link. Do not narrate routine production details.
 
 ## Follow-up actions
