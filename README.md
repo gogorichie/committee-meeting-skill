@@ -23,7 +23,7 @@ Install the `skills/committee-meeting-skill` folder in your assistant's supporte
 
 > Use committee-meeting-skill to create minutes from this agenda and transcript. Keep the updates brief and include decisions and next actions.
 
-The skill needs document-creation tools to produce Word files. It only sends email or creates tasks when you ask it to.
+The skill uses a Word document skill when one is available. Otherwise, it uses python-docx to make the Word file. It only sends email or creates tasks when you ask it to.
 
 ## Files
 
