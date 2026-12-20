@@ -30,3 +30,7 @@ The skill is a set of instructions. It does not store or send anything by itself
   - `references/local/` inside the skill folder, for name lists and organization profiles. This folder has its own `.gitignore`, so it stays protected when you copy the skill into another repository.
   - `private/` at the top of the repository, for real agendas, transcripts, and contact lists
   - `output/`, plus any `.docx` or `.pdf` file, for documents the skill makes
+
+## Share the skill safely
+
+`.gitignore` only controls what Git tracks. Zipping your working folder can include private name lists and profiles that Git ignores. Share the official release ZIP when available, or use `git archive` from a reviewed commit. Check the archive contents before sharing.
