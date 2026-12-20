@@ -9,7 +9,7 @@ Use the same clean structure for any committee, board, task force, project team,
 - Follows the meeting agenda and adapts section names to the meeting.
 - Includes prayer or other traditions only when relevant to that meeting.
 - Records who led the meeting, attendance, quorum, guests, motions, votes, decisions, and closing time.
-- Notes a closed session without recording what was said.
+- Notes a closed session without recording what was said, and makes a separate confidential record when you ask.
 - Keeps important costs and dates.
 - Names action owners when they are known.
 - Leaves out jokes, repeated discussion, and personal remarks.
@@ -18,6 +18,18 @@ Use the same clean structure for any committee, board, task force, project team,
 - Creates an editable Word document and checks its page layout.
 
 The two-page length is a goal. Longer meetings may need more space.
+
+## Privacy
+
+Meeting records often hold private details. Before you upload any:
+
+- Use a workspace your organization approves. The app you use, such as Claude or ChatGPT, decides who can see your files and how long they are kept.
+- Remove details the minutes do not need, such as phone numbers or health details.
+- Keep closed-session records apart. The skill can make a separate confidential record when you ask.
+- Read the minutes before you share them. The skill sends email, creates tasks, or changes calendars only when you ask.
+- Never post real meeting data in public issues, pull requests, or test files.
+
+Read the full [privacy guide](skills/committee-meeting-skill/PRIVACY.md) before using real records.
 
 ## Use it
 
@@ -32,11 +44,11 @@ Then ask:
 
 ## Keep a name list
 
-Transcripts often mishear names. Add a file for your group to `skills/committee-meeting-skill/references/local/`. The [folder guide](skills/committee-meeting-skill/references/local/README.md) shows the format. Git ignores your files there, so real names stay off GitHub.
+Transcripts often mishear names. Add a file for your group to `skills/committee-meeting-skill/references/local/`. Put real agendas and transcripts in a `private/` folder. The [folder guide](skills/committee-meeting-skill/references/local/README.md) shows the format. Git ignores your files there, so real names stay off GitHub.
 
 ## Try the sample
 
-The [sample meeting](examples/sample-meeting) is made up. Give the skill its agenda and transcript, then compare the result with the expected minutes.
+The [sample meeting](examples/sample-meeting/README.md) is made up. Give the skill its agenda and transcript, then use the checklist to review the result.
 
 The skill uses a Word document skill when one is available. Otherwise, it uses python-docx to make the Word file. It only sends email or creates tasks when you ask it to.
 
@@ -44,8 +56,10 @@ The skill uses a Word document skill when one is available. Otherwise, it uses p
 
 - [Skill instructions](skills/committee-meeting-skill/SKILL.md)
 - [Minutes layout](skills/committee-meeting-skill/references/format.md)
+- [Privacy guide](skills/committee-meeting-skill/PRIVACY.md)
+- [Closed sessions](skills/committee-meeting-skill/references/confidentiality.md)
 - [Name list guide](skills/committee-meeting-skill/references/local/README.md)
-- [Sample meeting](examples/sample-meeting)
+- [Sample meeting](examples/sample-meeting/README.md)
 - [OpenAI settings](skills/committee-meeting-skill/agents/openai.yaml)
 
-Actual meeting records, email addresses, and transcripts are not stored in this repository.
+Actual meeting records, email addresses, and transcripts are not stored in this repository. Run `tests/check-ignore.sh` to check that private files stay out of Git.
