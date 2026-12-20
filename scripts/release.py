@@ -20,7 +20,9 @@ VERSION = re.compile(rf"v{NUMBER}\.{NUMBER}\.{NUMBER}(?:-rc\.[1-9][0-9]*)?")
 # Review each new public file before including it. Never walk the working folder.
 FILES = (
     "SKILL.md", "LICENSE", "PRIVACY.md", "agents/openai.yaml",
-    "references/confidentiality.md", "references/format.md",
+    "assets/profile.example.yaml",
+    "references/confidentiality.md", "references/continuity.md", "references/format.md",
+    "references/profiles.md",
     "references/motions.md", "references/validation.md",
     "references/local/.gitignore", "references/local/README.md",
     "scripts/validate_docx.py",
