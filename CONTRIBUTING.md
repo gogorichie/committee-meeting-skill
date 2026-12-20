@@ -20,7 +20,7 @@ Run these commands from the repository root using Git, Bash and Python 3.11 or n
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install PyYAML==6.0.3
+python -m pip install -r requirements.txt
 git diff --check
 bash tests/check-ignore.sh
 python -B -m unittest discover -s tests -p 'test_release.py' -v
@@ -32,3 +32,7 @@ python -B -m unittest discover -s tests -p 'test_release.py' -v
 - After committing locally, run `python scripts/release.py v1.0.0-rc.1` as a dry run. It reads the committed revision. It checks the packaged references, YAML, skill name and license. Review the ZIP contents and generated notes in `output/`.
 
 Open a pull request against `main`. Link the issue and state what you checked, what passed and what you could not test. See [the release guide](RELEASING.md) for version and publishing steps.
+
+## Dependency updates
+
+[Dependabot](.github/dependabot.yml) checks GitHub Actions and [Python release tools](requirements.txt) weekly. Keep Python version pins in that file so contributors and the release workflow use the same versions. Review the upstream changes and run the checks above before merging an update.
