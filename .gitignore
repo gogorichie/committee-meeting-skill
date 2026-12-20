@@ -9,7 +9,8 @@
 *.mp3
 *.wav
 
-# Python caches
+# Local Python environment and test caches
+.venv/
 __pycache__/
 
 # Generated documents and page previews

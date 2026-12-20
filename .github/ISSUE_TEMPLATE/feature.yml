@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an improvement and describe how to check it.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Use a made-up meeting. Do not post real names, email addresses, transcripts, confidential files, screenshots of real records or private links.
+  - type: textarea
+    id: need
+    attributes:
+      label: Who needs this and what are they trying to do?
+      description: Describe the problem using a fictional example.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: How should the skill behave?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What result would show the change works?
+      placeholder: Include both confirmed assignments exactly once and omit the unassigned suggestion.
+    validations:
+      required: true
