@@ -9,7 +9,7 @@ Use the group, roles and traditions supported by the current request. Give each 
 
 ## Establish what happened
 
-1. For each fact, use the user's latest explicit correction first, then current meeting notes or transcripts. Use the agenda for the planned date, group name and order when current evidence agrees or is silent. Use approved prior minutes only for history and profile preferences only for presentation. A confirmed reschedule overrides the agenda.
+1. For each fact, use the user's latest explicit correction first, then current meeting notes or transcripts. Use the agenda for the planned date, group name, order and next meeting when current evidence agrees or is silent. Use approved prior minutes only for history and profile preferences only for presentation. A confirmed reschedule overrides the agenda.
 2. With only an agenda, offer a labeled draft outline or ask for notes. Require evidence that each report, prayer, devotion or other activity took place. Never fill in events from custom or past meetings.
 3. Identify who presided separately from who holds the chair. Require evidence for each person's presence, absence, excused status or late arrival, even for the chair. Record guests and quorum only when supported.
 4. Use confirmed names. If needed, consult only the matching group's [local spelling guide](references/local/README.md). A name list cannot establish attendance or office. If two people share a name, use a confirmed full name or ask in chat which person the source means. When the user confirms a spelling in a coding agent, offer to add it to the matching local file.
