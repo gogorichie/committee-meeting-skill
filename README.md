@@ -1,19 +1,20 @@
 # Committee Meeting Skill
 
-Create short, clear meeting minutes from an agenda, transcript, or notes. Each topic explains the update, decision, and next action.
+Create short, clear meeting minutes from transcripts or notes. With just an agenda, start with a draft outline. Each topic explains the update, decision, and next action.
 
 Use the same clean structure for any committee, board, task force, project team, or organization. The skill takes the meeting name, people, roles, and traditions from your current sources.
 
 ## What it does
 
 - Follows the meeting agenda and adapts section names to the meeting.
-- Includes prayer or other traditions only when relevant to that meeting.
+- Includes prayers, traditions and reports only when the sources show they took place.
 - Records who led the meeting, attendance, quorum, guests, motions, votes, decisions, and closing time.
 - Notes a closed session without recording what was said, and makes a separate confidential record when you ask.
 - Keeps important costs and dates.
 - Names action owners when they are known.
 - Leaves out jokes, repeated discussion, and personal remarks.
-- Uses confirmed names and preserves later corrections.
+- Uses confirmed names and preserves corrections across revisions.
+- Checks the draft against the meeting record before delivery, including votes, spending limits and who can act.
 - Checks your own name list so misheard names are spelled right.
 - Creates an editable Word document and checks its page layout.
 
@@ -46,15 +47,19 @@ Then ask:
 
 Transcripts often mishear names. Add a file for your group to `skills/committee-meeting-skill/references/local/`. Put real agendas and transcripts in a `private/` folder. The [folder guide](skills/committee-meeting-skill/references/local/README.md) shows the format. Git ignores your files there, so real names stay off GitHub.
 
-## Try the sample
+## Try the samples
 
 The [sample meeting](examples/sample-meeting/README.md) is made up. Give the skill its agenda and transcript, then use the checklist to review the result. The [bad vote count test](examples/vote-count-mismatch/README.md) checks that the skill asks about a vote total that doesn't fit attendance.
+
+The [record accuracy cases](examples/record-accuracy/README.md) cover absent chairs, skipped agenda items, conflicting sources, corrections and amended motions.
 
 The skill uses a Word document skill when one is available. Otherwise, it uses python-docx to make the Word file. It only sends email or creates tasks when you ask it to.
 
 ## Files
 
 - [Skill instructions](skills/committee-meeting-skill/SKILL.md)
+- [Accuracy check](skills/committee-meeting-skill/references/validation.md)
+- [Motions and voting](skills/committee-meeting-skill/references/motions.md)
 - [Minutes layout](skills/committee-meeting-skill/references/format.md)
 - [Privacy guide](skills/committee-meeting-skill/PRIVACY.md)
 - [Closed sessions](skills/committee-meeting-skill/references/confidentiality.md)

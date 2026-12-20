@@ -13,6 +13,6 @@ Each file should name the group and list confirmed spellings:
 | Dan Mill, Dan Miller | Dan Mueller |
 ```
 
-The skill uses these only to spell names correctly. It does not treat the list as an attendance roster or a list of current officers.
+When a user confirms a spelling in a coding agent, offer to add it to the matching local file. The skill uses these lists only to spell names correctly. It does not treat the list as an attendance roster or a list of current officers.
 
 Git ignoring these files does not keep them out of a ZIP. Zipping your working folder can include private name lists and profiles that Git ignores. Share the official release ZIP when available, or use `git archive` from a reviewed commit. Check the archive contents before sharing.

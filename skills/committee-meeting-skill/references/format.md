@@ -4,7 +4,7 @@ Use this structure, adapting the agenda's labels and order as needed:
 
 1. **Title** — Meeting, committee, board, or team name followed by Meeting Minutes.
 2. **Organization and meeting date** — Two compact lines; mark Draft for review when applicable.
-3. **Opening business** — Actual presiding officer and call-to-order time; quorum, attendance, absent or excused members, guests, and late arrivals; opening remarks or traditions if applicable; prior minutes and any motion to approve them.
+3. **Opening business** — Name who presided and when the meeting began. Note confirmed attendance, absences, excused members, guests, late arrivals and quorum. Include opening remarks and traditions only when they occurred. Record any action on prior minutes.
 4. **Old business** — One paragraph for each continuing agenda topic.
 5. **New business** — One paragraph for each new topic, including planning or membership changes when discussed.
 6. **Closed session** — Only when one occurred: entry and exit times, the purpose in general terms, and any action taken. No discussion and no names of people discussed. See [confidentiality.md](confidentiality.md).
@@ -32,5 +32,12 @@ Treat examples as writing patterns, not facts for a future meeting. Replace all 
 - Bold topic labels at the start of normal paragraphs; avoid tables for narrative updates.
 - 9-point footer with draft status when applicable, meeting date, and page number.
 - Use natural pagination. Place a section on a new page only when helpful; avoid large blank areas and empty pages.
-- If Calibri is not installed, renderers such as LibreOffice use Carlito. It has the same spacing, so the page count holds.
+- If Calibri is unavailable, use Carlito when installed and check page breaks after rendering.
 - Keep the text readable and compact. Use two pages as a target, not an absolute limit.
+
+## Document and layout checks
+
+- Write at about an eighth-grade reading level. Aim for two to four sentences per topic. Drop repeated debate, jokes, speculation, personal criticism and unnecessary health or family details.
+- For DOCX, use the available documents skill and its rendering workflow. If unavailable, create the file with python-docx. Remove any inherited decorative title border.
+- Render and inspect each page, for example with LibreOffice. Fix clipping, overflow, blank pages and awkward breaks. Never shrink text to fit two pages. If no renderer is available, check the page, margins, fonts and spacing in the file and tell the user the pages were not visually checked.
+- In chat, provide a downloadable file. In a coding agent, save to the working directory or the user's chosen path. Keep the same file name when revising.
