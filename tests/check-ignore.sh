@@ -16,6 +16,8 @@ private=(
   minutes-preview.png
   meeting.vtt
   recording.m4a
+  examples/sample-meeting/private/test.md
+  tests/fixtures/output/test.docx
 )
 safe=(
   skills/committee-meeting-skill/references/local/README.md

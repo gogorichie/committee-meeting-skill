@@ -3,7 +3,6 @@
 # Name lists and profiles: references/local/ has its own .gitignore, so it stays protected when the skill is copied.
 
 # Real agendas, transcripts, minutes, contact lists, and recordings
-private/
 *.vtt
 *.srt
 *.m4a
@@ -11,7 +10,6 @@ private/
 *.wav
 
 # Generated documents and page previews
-output/
 *.docx
 *.pdf
 page-*.png
@@ -20,3 +18,7 @@ page-*.png
 # Made-up test files and examples may use any of these formats
 !tests/fixtures/**
 !examples/**
+
+# These folders stay private everywhere, even inside examples/ and tests/fixtures/. Keep them last so they win.
+private/
+output/
