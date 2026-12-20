@@ -23,6 +23,7 @@ FILES = (
     "references/confidentiality.md", "references/format.md",
     "references/motions.md", "references/validation.md",
     "references/local/.gitignore", "references/local/README.md",
+    "scripts/validate_docx.py",
 )
 
 

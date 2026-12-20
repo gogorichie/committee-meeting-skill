@@ -39,5 +39,6 @@ Treat examples as writing patterns, not facts for a future meeting. Replace all 
 
 - Write at about an eighth-grade reading level. Aim for two to four sentences per topic. Drop repeated debate, jokes, speculation, personal criticism and unnecessary health or family details.
 - For DOCX, use the available documents skill and its rendering workflow. If unavailable, create the file with python-docx. Remove any inherited decorative title border.
+- When Python and python-docx are available, run [validate_docx.py](../scripts/validate_docx.py) on the file and fix what it reports.
 - Render and inspect each page, for example with LibreOffice. Fix clipping, overflow, blank pages and awkward breaks. Never shrink text to fit two pages. If no renderer is available, check the page, margins, fonts and spacing in the file and tell the user the pages were not visually checked.
 - In chat, provide a downloadable file. In a coding agent, save to the working directory or the user's chosen path. Keep the same file name when revising.

@@ -51,7 +51,7 @@ Choose one scope per installation. For a project install, open the tool in that 
 
 > Use committee-meeting-skill to draft minutes for the Lake Path Club meeting on May 6, 2026. Robin led the meeting. The club received an estimate of $450 for benches. No purchase was approved. Jo will get another quote by May 12. The meeting ended at 7:45 p.m.
 
-Expect a draft with Robin presiding, a $450 estimate, no spending approval, Jo's May 12 task and the 7:45 p.m. closing. No email, task or calendar entry should be created.
+Expect a draft with Robin presiding, a $450 estimate, no spending approval, Jo's May 12 task and the 7:45 p.m. closing. The skill only sends email, creates tasks or changes calendars when you ask it to.
 
 Word output needs file creation. The skill uses the host's document tools when available. Otherwise it needs Python with `python-docx`. A renderer such as LibreOffice lets it inspect the pages. If rendering is unavailable, expect a settings check and a notice that the pages were not visually checked. Ask for minutes in chat if the host cannot create files.
 
@@ -69,6 +69,12 @@ The [sample meeting](examples/sample-meeting/README.md) is made up. Give the ski
 
 The [record accuracy cases](examples/record-accuracy/README.md) cover absent chairs, skipped agenda items, conflicting sources, corrections and amended motions.
 
+## Prove it works
+
+- [Behavior tests](tests/EVALUATION.md) run five made-up meetings, from a church committee to a school board, and grade each draft against expected facts. [Results](tests/results/) record what passed on each tested version.
+- [validate_docx.py](skills/committee-meeting-skill/scripts/validate_docx.py) checks a Word file's page setup, fonts, spacing and footer.
+- Every pull request runs the [repository checks](tests/README.md): skill metadata, Markdown, links, Word formatting and private files.
+
 ## Contribute and release
 
 Read the [contributor guide](CONTRIBUTING.md), [changelog](CHANGELOG.md) and [release guide](RELEASING.md).
@@ -83,6 +89,7 @@ Read the [contributor guide](CONTRIBUTING.md), [changelog](CHANGELOG.md) and [re
 - [Closed sessions](skills/committee-meeting-skill/references/confidentiality.md)
 - [Name list guide](skills/committee-meeting-skill/references/local/README.md)
 - [Sample meeting](examples/sample-meeting/README.md)
+- [Tests and checks](tests/README.md)
 - [OpenAI settings](skills/committee-meeting-skill/agents/openai.yaml)
 
 Actual meeting records, email addresses, and transcripts are not stored in this repository. Run `tests/check-ignore.sh` to check that private files stay out of Git.
