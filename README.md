@@ -59,6 +59,18 @@ Word output needs file creation. The skill uses the host's document tools when a
 
 Keep the previous clean ZIP. Back up private name lists separately before replacing the installed folder. In a chat app, use the available update option or remove your old personal copy and upload the new ZIP. In a coding tool, replace the folder at the same scope. Restore local lists only in your approved private workspace. Repeat the fictional check. To roll back, repeat these steps with the earlier version.
 
+## Remember between meetings
+
+Supply the approved minutes and the latest notes for the same group. Identify each meeting by date and tell the skill which version was approved. It works from the records you provide. Keep the originals in your own approved workspace.
+
+- “Compare the April minutes with the May notes. Show what changed and what still needs confirmation.”
+- “List open work with the owner, due date and last update. Show any reassignments.”
+- “Draft the next editable agenda. Add the garden proposal and mark the proposed date tentative.”
+
+Ask for just the output you need. A missing update stays unconfirmed. Finished work stays off the agenda. These requests leave approved minutes untouched and send nothing.
+
+For optional defaults, copy the [fictional YAML profile](skills/committee-meeting-skill/assets/profile.example.yaml) outside the repository and the installed skill. Set the group, layout, agenda order, file naming and preferred providers. Supply the private copy for that group only. See [profile settings](skills/committee-meeting-skill/references/profiles.md) and [try two fictional meetings](examples/between-meetings/README.md).
+
 ## Keep a name list
 
 Transcripts often mishear names. Add a file for your group to `skills/committee-meeting-skill/references/local/`. Put real agendas and transcripts in a `private/` folder. The [folder guide](skills/committee-meeting-skill/references/local/README.md) shows the format. Git ignores your files there, so real names stay off GitHub.
