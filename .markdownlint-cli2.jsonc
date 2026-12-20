@@ -1,0 +1,9 @@
+{
+  "config": {
+    // Docs use one line per paragraph.
+    "MD013": false,
+    // Transcripts mark stage directions like "(Raj leaves.)" in italics.
+    "MD036": false
+  },
+  "ignores": ["node_modules/**", "private/**", "output/**"]
+}
