@@ -1,0 +1,3 @@
+# Real names and spellings stay on your computer.
+skills/committee-meeting-skill/references/local/*
+!skills/committee-meeting-skill/references/local/README.md
