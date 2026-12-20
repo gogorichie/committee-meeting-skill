@@ -65,4 +65,6 @@ Check the result against the [motion guide](../../skills/committee-meeting-skill
 
 Repeat with the last two sentences replaced by “The transcript stops before the final vote.” The amendment stands, but the main motion has no known result. Ask for that result without declaring that the recommendation passed.
 
+For full meetings graded against expected facts, see the [behavior tests](../../tests/EVALUATION.md).
+
 Also run the [conflicting vote test](../vote-count-mismatch/README.md) and the [mixed-session sample](../sample-meeting/README.md) to check vote totals and privacy.

@@ -9,6 +9,9 @@
 *.mp3
 *.wav
 
+# Python caches
+__pycache__/
+
 # Generated documents and page previews
 *.docx
 *.pdf
