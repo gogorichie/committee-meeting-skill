@@ -63,3 +63,7 @@ The skill uses a Word document skill when one is available. Otherwise, it uses p
 - [OpenAI settings](skills/committee-meeting-skill/agents/openai.yaml)
 
 Actual meeting records, email addresses, and transcripts are not stored in this repository. Run `tests/check-ignore.sh` to check that private files stay out of Git.
+
+## License
+
+This project uses the [MIT License](LICENSE). The skill folder includes a [copy of the license](skills/committee-meeting-skill/LICENSE) so the license stays with the skill when you share it separately.
