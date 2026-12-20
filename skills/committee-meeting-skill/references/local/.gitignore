@@ -1,0 +1,4 @@
+# Keep name lists and profiles out of Git, even when this skill is copied into another repository.
+*
+!.gitignore
+!README.md

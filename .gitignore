@@ -1,0 +1,24 @@
+# Real meeting data stays on your computer. See skills/committee-meeting-skill/PRIVACY.md.
+
+# Name lists and profiles: references/local/ has its own .gitignore, so it stays protected when the skill is copied.
+
+# Real agendas, transcripts, minutes, contact lists, and recordings
+*.vtt
+*.srt
+*.m4a
+*.mp3
+*.wav
+
+# Generated documents and page previews
+*.docx
+*.pdf
+page-*.png
+*-preview.png
+
+# Made-up test files and examples may use any of these formats
+!tests/fixtures/**
+!examples/**
+
+# These folders stay private everywhere, even inside examples/ and tests/fixtures/. Keep them last so they win.
+private/
+output/
