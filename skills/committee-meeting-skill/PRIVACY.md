@@ -27,6 +27,6 @@ The skill is a set of instructions. It does not store or send anything by itself
 
 - Never post real names, email addresses, transcripts, or minutes in public issues, pull requests, or test files. Use made-up people and meetings instead.
 - If you work in a copy of the GitHub repository, Git ignores these places, so your files stay on your computer:
-  - `references/local/` inside the skill folder, for name lists and organization profiles
+  - `references/local/` inside the skill folder, for name lists and organization profiles. This folder has its own `.gitignore`, so it stays protected when you copy the skill into another repository.
   - `private/` at the top of the repository, for real agendas, transcripts, and contact lists
   - `output/`, plus any `.docx` or `.pdf` file, for documents the skill makes

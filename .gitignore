@@ -1,8 +1,6 @@
 # Real meeting data stays on your computer. See skills/committee-meeting-skill/PRIVACY.md.
 
-# Name lists and private organization profiles
-skills/committee-meeting-skill/references/local/*
-!skills/committee-meeting-skill/references/local/README.md
+# Name lists and profiles: references/local/ has its own .gitignore, so it stays protected when the skill is copied.
 
 # Real agendas, transcripts, minutes, contact lists, and recordings
 private/

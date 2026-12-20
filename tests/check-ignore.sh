@@ -19,6 +19,7 @@ private=(
 )
 safe=(
   skills/committee-meeting-skill/references/local/README.md
+  skills/committee-meeting-skill/references/local/.gitignore
   skills/committee-meeting-skill/references/format.md
   skills/committee-meeting-skill/assets/profile.example.yaml
   skills/committee-meeting-skill/assets/minutes-template.dotx
@@ -34,6 +35,19 @@ done
 for p in "${safe[@]}"; do
   git check-ignore -q --no-index "$p" && { echo "Ignored, but should be allowed: $p"; fail=1; }
 done
+
+# The name list folder must stay protected when the skill is copied into another repository.
+# Only its .gitignore and README are copied, so real name lists never leave this folder.
+tmp=$(mktemp -d)
+mkdir -p "$tmp/committee-meeting-skill/references/local"
+cp skills/committee-meeting-skill/references/local/{.gitignore,README.md} "$tmp/committee-meeting-skill/references/local/"
+git -C "$tmp" init -q
+l=committee-meeting-skill/references/local
+git -C "$tmp" check-ignore -q --no-index "$l/garden-club.md" || { echo "Copied skill: name lists are not ignored"; fail=1; }
+for p in "$l/README.md" "$l/.gitignore"; do
+  git -C "$tmp" check-ignore -q --no-index "$p" && { echo "Copied skill: $p is ignored, but should be allowed"; fail=1; }
+done
+rm -rf "$tmp"
 
 # A file added with "git add -f" skips .gitignore. Catch it here, since release packages come from tracked files.
 forced=$(git ls-files -ci --exclude-standard)

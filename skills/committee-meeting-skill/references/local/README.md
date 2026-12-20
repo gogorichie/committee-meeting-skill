@@ -1,6 +1,6 @@
 # Local name lists
 
-Put one file here for each group you take minutes for, such as `garden-club.md`. Git ignores every file in this folder except this one, so real names stay off GitHub.
+Put one file here for each group you take minutes for, such as `garden-club.md`. This folder has its own `.gitignore`. Git ignores every file here except that one and this guide, so real names stay off GitHub. The protection stays with the folder, even when you copy the skill into another repository.
 
 Each file should name the group and list confirmed spellings:
 
