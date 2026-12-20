@@ -1,3 +1,24 @@
-# Real names and spellings stay on your computer.
+# Real meeting data stays on your computer. See skills/committee-meeting-skill/PRIVACY.md.
+
+# Name lists and private organization profiles
 skills/committee-meeting-skill/references/local/*
 !skills/committee-meeting-skill/references/local/README.md
+
+# Real agendas, transcripts, minutes, contact lists, and recordings
+private/
+*.vtt
+*.srt
+*.m4a
+*.mp3
+*.wav
+
+# Generated documents and page previews
+output/
+*.docx
+*.pdf
+page-*.png
+*-preview.png
+
+# Made-up test files and examples may use any of these formats
+!tests/fixtures/**
+!examples/**
