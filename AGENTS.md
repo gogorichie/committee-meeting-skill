@@ -8,4 +8,5 @@
 - Keep real names in `skills/committee-meeting-skill/references/local/` and other real meeting files in `private/`. Git ignores both. Use made-up people in examples.
 - Run `tests/check-ignore.sh` after changing `.gitignore`.
 - Do not commit actual meeting records, transcripts, email addresses, credentials, or generated document previews.
-- Validate YAML frontmatter, names, and relative reference paths after edits. For document output changes, render and inspect representative pages.
+- Validate YAML frontmatter, names, and relative reference paths after edits with the checks in `tests/README.md`. For document output changes, run `scripts/validate_docx.py`, then render and inspect representative pages.
+- After changing the skill's instructions, rerun the behavior tests in `tests/EVALUATION.md` and record the results.

@@ -53,6 +53,12 @@ The [sample meeting](examples/sample-meeting/README.md) is made up. Give the ski
 
 The [record accuracy cases](examples/record-accuracy/README.md) cover absent chairs, skipped agenda items, conflicting sources, corrections and amended motions.
 
+## Prove it works
+
+- [Behavior tests](tests/EVALUATION.md) run five made-up meetings, from a church committee to a school board, and grade each draft against expected facts. [Results](tests/results/) record what passed on each tested version.
+- [validate_docx.py](skills/committee-meeting-skill/scripts/validate_docx.py) checks a Word file's page setup, fonts, spacing and footer.
+- Every pull request runs the [repository checks](tests/README.md): skill metadata, Markdown, links, Word formatting and private files.
+
 The skill uses a Word document skill when one is available. Otherwise, it uses python-docx to make the Word file. It only sends email or creates tasks when you ask it to.
 
 ## Files
@@ -65,6 +71,7 @@ The skill uses a Word document skill when one is available. Otherwise, it uses p
 - [Closed sessions](skills/committee-meeting-skill/references/confidentiality.md)
 - [Name list guide](skills/committee-meeting-skill/references/local/README.md)
 - [Sample meeting](examples/sample-meeting/README.md)
+- [Tests and checks](tests/README.md)
 - [OpenAI settings](skills/committee-meeting-skill/agents/openai.yaml)
 
 Actual meeting records, email addresses, and transcripts are not stored in this repository. Run `tests/check-ignore.sh` to check that private files stay out of Git.
