@@ -10,3 +10,4 @@
 - Do not commit actual meeting records, transcripts, email addresses, credentials, or generated document previews.
 - Validate YAML frontmatter, names, and relative reference paths after edits with the checks in `tests/README.md`. For document output changes, run `scripts/validate_docx.py`, then render and inspect representative pages.
 - After changing the skill's instructions, rerun the behavior tests in `tests/EVALUATION.md` and record the results.
+- Label every pull request with the AI tool that worked on it: `Claude` for Claude, `OpenAI` for OpenAI or ChatGPT (including Codex), and `Copilot` for GitHub Copilot. Add more than one label if more than one tool worked on it.
