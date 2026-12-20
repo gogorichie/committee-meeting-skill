@@ -13,7 +13,7 @@ March 9, 2026 — Draft for review
 
 ## Old business
 
-**Tool shed repair.** A roofer estimated about $1,800 to replace the shed roof and can start in April. Joy Banks moved, and Raj Patel seconded, to approve up to $2,000 for the roof. The motion passed with five in favor, one opposed, and one abstaining. Sam Ortiz will book the roofer this week.
+**Tool shed repair.** A roofer estimated about $1,800 to replace the shed roof and can start in April. Joy Banks moved, and Raj Patel seconded, to approve up to $2,000 for the roof. The motion passed with four in favor, one opposed, and one abstaining. Sam Ortiz will book the roofer this week.
 
 ## New business
 

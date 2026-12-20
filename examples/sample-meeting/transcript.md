@@ -22,7 +22,7 @@ This meeting is made up. See [README.md](README.md) for how to use it.
 
 **Raj Patel:** Second.
 
-**Dan Mueller:** All in favor? Five hands. Opposed? Lena. Anyone abstaining? Pat, okay. It passes five to one with one abstaining. Sam, can you book the roofer?
+**Dan Mueller:** All in favor? Four hands. Opposed? Lena. Anyone abstaining? Pat, okay. It passes four to one with one abstaining. Sam, can you book the roofer?
 
 **Sam Ortiz:** I'll call him this week.
 
