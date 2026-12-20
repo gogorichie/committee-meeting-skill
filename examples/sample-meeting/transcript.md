@@ -1,6 +1,6 @@
 # Sample transcript (fictional)
 
-This meeting is made up. Use it to test the skill. A good result matches `expected-minutes.md` in substance, not word for word.
+This meeting is made up. See [README.md](README.md) for how to use it.
 
 **Pat Okafor (chair):** It's 7:04. Dan is going to run tonight since I lost my voice. Dan?
 
@@ -40,11 +40,21 @@ This meeting is made up. Use it to test the skill. A good result matches `expect
 
 **Dan Mueller:** Water bill. The city raised the rate. Our bill could go up about 15 percent. Let's look at it again in April. Nobody needs to do anything yet.
 
-**Dan Mueller:** We'll go into closed session now for a volunteer concern. Ms. Alvarez, thanks for coming.
+**Dan Mueller:** It's 7:58. We'll go into closed session now for a volunteer concern. Ms. Alvarez, thanks for coming.
 
-*(Closed session. Members discussed a volunteer concern. They took no action.)*
+*(Ms. Alvarez leaves. Closed session begins.)*
 
-**Dan Mueller:** We're back. No action was taken. Next meeting is April 13 at 7. Motion to adjourn?
+**Pat Okafor:** Two members told me Chris Hale has missed his last three watering shifts. Chris told me he's having knee surgery next month, so he's been in a lot of pain.
+
+**Sam Ortiz:** I don't want him to feel pushed out. He's been with us ten years.
+
+**Lena Cho:** I move that Pat talk with Chris about a lighter schedule.
+
+**Raj Patel:** Second.
+
+**Dan Mueller:** All in favor? That's all six. It passes.
+
+**Dan Mueller:** It's 8:09. We're back in open session. Next meeting is April 13 at 7. Motion to adjourn?
 
 **Raj Patel:** So moved.
 

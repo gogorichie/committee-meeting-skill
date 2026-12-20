@@ -23,7 +23,7 @@ March 9, 2026 — Draft for review
 
 ## Closed session
 
-The club met in closed session to discuss a volunteer concern. No action was taken.
+The club met in closed session from 7:58 to 8:09 p.m. to discuss a volunteer matter. Members approved a motion for the chair to follow up privately.
 
 ## Next meeting
 

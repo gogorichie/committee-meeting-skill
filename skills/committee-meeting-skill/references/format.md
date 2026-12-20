@@ -7,7 +7,7 @@ Use this structure, adapting the agenda's labels and order as needed:
 3. **Opening business** — Actual presiding officer and call-to-order time; quorum, attendance, absent or excused members, guests, and late arrivals; opening remarks or traditions if applicable; prior minutes and any motion to approve them.
 4. **Old business** — One paragraph for each continuing agenda topic.
 5. **New business** — One paragraph for each new topic, including planning or membership changes when discussed.
-6. **Closed session** — Only when one occurred: that it happened, its stated purpose, and any action taken. Never its discussion.
+6. **Closed session** — Only when one occurred: entry and exit times, the purpose in general terms, and any action taken. No discussion and no names of people discussed. See [confidentiality.md](confidentiality.md).
 7. **Assignments and next meeting** — Next meeting date and time, acting chair if relevant, and any assigned roles.
 8. **Closing** — Confirmed adjournment time and any closing activity that actually occurred.
 
