@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a problem with the skill, its output or installation.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Use a made-up meeting. Do not post real names, email addresses, transcripts, confidential files, screenshots of real records or private links.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did this happen?
+      options:
+        - Claude
+        - Claude Code
+        - ChatGPT
+        - Codex
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version or commit
+      description: Use the release tag, commit ID or “unknown” if you cannot find it.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Include your steps and a short fictional prompt. Keep live services disconnected.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Summarize the difference using only your fictional example.
+    validations:
+      required: true

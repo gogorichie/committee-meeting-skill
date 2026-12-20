@@ -1,0 +1,17 @@
+# Changelog
+
+## Unreleased
+
+### Added
+
+- Draft and revise meeting minutes in Word from notes, transcripts and corrections.
+- Check attendance, votes, costs, assignments and dates against the meeting record.
+- Keep closed-session material separate and use private name lists for spelling.
+- Try the skill with fictional meetings and check results before using real records.
+- Build a versioned ZIP and prepare draft release notes from Git history.
+
+## Entry format
+
+When a release ships, move its changes under a heading in the form `## [vX.Y.Z] - YYYY-MM-DD`. Link the version to its published GitHub release. Start a fresh Unreleased section above it. Use only headings that apply, such as Breaking changes, Added, Changed, Fixed and Removed. For breaking changes, include an upgrade step. Keep roadmap targets out of the release history.
+
+See [version rules](RELEASING.md#choose-a-version).

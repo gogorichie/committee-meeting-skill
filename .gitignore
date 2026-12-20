@@ -22,3 +22,7 @@ page-*.png
 # These folders stay private everywhere, even inside examples/ and tests/fixtures/. Keep them last so they win.
 private/
 output/
+
+# Local Python environment and test caches
+.venv/
+__pycache__/

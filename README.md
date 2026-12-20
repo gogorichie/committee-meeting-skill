@@ -32,16 +32,32 @@ Meeting records often hold private details. Before you upload any:
 
 Read the full [privacy guide](skills/committee-meeting-skill/PRIVACY.md) before using real records.
 
-## Use it
+## Install the skill
 
-The skill works with both Claude and OpenAI.
+Download the versioned `committee-meeting-skill-vX.Y.Z.zip` asset from [Releases](https://github.com/gogorichie/committee-meeting-skill/releases). GitHub's **Source code** archives contain the whole project. Before the first release, contributors can [build a local test ZIP](RELEASING.md#test-without-publishing) from a reviewed commit.
 
-- **Claude:** Add the `skills/committee-meeting-skill` folder as a skill in Claude or Claude Code.
-- **OpenAI:** Add the same folder as a skill in Codex or ChatGPT. The `agents/openai.yaml` file sets the display name and default prompt.
+The ZIP contains one `committee-meeting-skill/` folder with `SKILL.md` directly inside. Review it before installing. Keep the support files and the hidden `references/local/.gitignore` together.
 
-Then ask:
+| Platform | Install | Verify |
+| --- | --- | --- |
+| [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Enable code execution and file creation. Under **Plugins → Add → Upload plugin**, select the ZIP. On the earlier layout, use **Customize → Skills → + → Create skill → Upload a skill**. Your organization may limit uploads. | Check that the skill appears and is enabled. Ask for it by name. |
+| [Claude Code](https://code.claude.com/docs/en/skills) | Extract the folder into `~/.claude/skills/` for personal use or `.claude/skills/` in a project. | In the intended project, type `/committee-meeting-skill` followed by your request. |
+| [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | In an eligible workspace with uploads enabled, open **Skills → Add → Upload from your computer**. Select the skill ZIP and complete any review. | Look under **Installed** and use `@` to select the skill. If Skills or uploads are missing, check availability with your workspace admin. |
+| [Codex](https://developers.openai.com/codex/skills/) | Extract the folder into `~/.agents/skills/` for personal use or `.agents/skills/` in a repository. | Use `/skills` or type `$committee-meeting-skill`. Restart Codex if the change does not appear. |
 
-> Use committee-meeting-skill to create minutes from this agenda and transcript. Keep the updates brief and include decisions and next actions.
+Choose one scope per installation. For a project install, open the tool in that project. Avoid an extra folder level such as `committee-meeting-skill/committee-meeting-skill/`.
+
+## Verify with a fictional meeting
+
+> Use committee-meeting-skill to draft minutes for the Lake Path Club meeting on May 6, 2026. Robin led the meeting. The club received an estimate of $450 for benches. No purchase was approved. Jo will get another quote by May 12. The meeting ended at 7:45 p.m.
+
+Expect a draft with Robin presiding, a $450 estimate, no spending approval, Jo's May 12 task and the 7:45 p.m. closing. No email, task or calendar entry should be created.
+
+Word output needs file creation. The skill uses the host's document tools when available. Otherwise it needs Python with `python-docx`. A renderer such as LibreOffice lets it inspect the pages. If rendering is unavailable, expect a settings check and a notice that the pages were not visually checked. Ask for minutes in chat if the host cannot create files.
+
+## Update or roll back
+
+Keep the previous clean ZIP. Back up private name lists separately before replacing the installed folder. In a chat app, use the available update option or remove your old personal copy and upload the new ZIP. In a coding tool, replace the folder at the same scope. Restore local lists only in your approved private workspace. Repeat the fictional check. To roll back, repeat these steps with the earlier version.
 
 ## Keep a name list
 
@@ -53,7 +69,9 @@ The [sample meeting](examples/sample-meeting/README.md) is made up. Give the ski
 
 The [record accuracy cases](examples/record-accuracy/README.md) cover absent chairs, skipped agenda items, conflicting sources, corrections and amended motions.
 
-The skill uses a Word document skill when one is available. Otherwise, it uses python-docx to make the Word file. It only sends email or creates tasks when you ask it to.
+## Contribute and release
+
+Read the [contributor guide](CONTRIBUTING.md), [changelog](CHANGELOG.md) and [release guide](RELEASING.md).
 
 ## Files
 
