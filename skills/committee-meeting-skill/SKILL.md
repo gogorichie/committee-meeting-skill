@@ -26,6 +26,7 @@ Produce concise, useful minutes for the organization and meeting identified in t
 - Put actions within their related topic. Do not repeat them in a separate action list unless requested.
 - Distinguish reports, proposals, recommendations, and approved decisions. Never turn discussion into approval or a suggestion into an assigned task.
 - Name the motion maker and seconder when supported. State the outcome and vote count, including abstentions, only when supported; do not infer unanimity from silence or agreement in discussion.
+- Check each vote count against the voting members present at that point in the meeting. Do not count guests unless the sources show they vote. If the total is more than the members present, or the counts conflict, leave out the tally and ask the user in chat for the correct count. Record the outcome without a count only when the sources state it clearly.
 - Treat budget figures as estimates when that is how they were presented. Do not turn a report of insurance or legal requirements into verified advice.
 - Do not invent attendees from unclear speech. Use confirmed names; ask a concise question outside the document if attendance is unresolved.
 - Ask only questions that materially change the official record. Keep uncertainty questions in chat rather than adding a Draft items to confirm section. If a fact remains unknown, omit unsupported detail or use a short neutral placeholder only when needed.

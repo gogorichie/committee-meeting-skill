@@ -48,7 +48,7 @@ Transcripts often mishear names. Add a file for your group to `skills/committee-
 
 ## Try the sample
 
-The [sample meeting](examples/sample-meeting/README.md) is made up. Give the skill its agenda and transcript, then use the checklist to review the result.
+The [sample meeting](examples/sample-meeting/README.md) is made up. Give the skill its agenda and transcript, then use the checklist to review the result. The [bad vote count test](examples/vote-count-mismatch/README.md) checks that the skill asks about a vote total that doesn't fit attendance.
 
 The skill uses a Word document skill when one is available. Otherwise, it uses python-docx to make the Word file. It only sends email or creates tasks when you ask it to.
 
