@@ -19,7 +19,7 @@ Grace Hill Community Church, Building Committee, Sunday, March 8, 2026, 12:30 p.
 
 ## Transcript
 
-**Walt Brennan (vice chair):** It's 12:34. Ruth is home sick today and sent her regrets, so I'll lead us. Here we have me, Grace Lindqvist, Tomas Reyes, and Pastor Helen Marsh. Four of five, so we have a quorum.
+**Walt Brennan (vice chair):** It's 12:34. Our chair, Ruth, is home sick today and sent her regrets, so I'll lead us. Here we have me, Grace Lindqvist, Tomas Reyes, and Pastor Helen Marsh. Four of five, so we have a quorum.
 
 **Walt Brennan:** We're running late after the potluck, so let's skip the opening prayer and get straight to it. Pastor Helen will close us out.
 
