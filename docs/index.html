@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Committee Meeting Skill | Meeting minutes, made simple</title>
+  <meta name="description" content="Turn committee notes into draft minutes. Compare a sample, install the free skill in Claude, ChatGPT or GitHub Copilot, and try your first prompt.">
+  <link rel="icon" href="assets/checklist.svg">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="menu.js"></script>
+  <script defer src="page.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="assets/checklist.svg" alt="" width="36" height="38">Committee Meeting Skill</a>
+    <button id="toggle" aria-expanded="false" aria-controls="links" hidden>Menu</button>
+    <nav id="links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#example">Example</a>
+      <a href="#install">Install</a>
+      <a href="guide.html">User guide</a>
+      <a href="#faq">FAQ</a>
+      <a class="github" href="https://github.com/gogorichie/committee-meeting-skill"><img src="assets/github.svg" alt="" width="21" height="21">GitHub</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <div>
+        <h1>Meeting minutes,<br><span>made simple.<svg viewBox="0 0 460 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M3 18Q172 -8 395 7Q464 12 456 18L450 20Q257 3 12 24Q-3 24 3 18Z"/></svg></span></h1>
+        <p>Turn your committee’s notes or transcript into clear meeting minutes with decisions, votes, and who’s doing what next.</p>
+        <div class="actions">
+          <a class="ts-button" href="#install">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>
+            Get the skill</a>
+          <a class="ts-button outline" href="#example">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            See an example</a>
+        </div>
+        <div class="apps">
+          <span>Works with</span>
+          <a href="#install" data-guide="claude"><img src="assets/claude.svg" alt="">Claude</a>
+          <a href="#install" data-guide="chatgpt"><img src="assets/openai.svg" alt="">ChatGPT</a>
+          <a href="#install" data-guide="copilot"><img src="assets/githubcopilot.svg" alt="">GitHub Copilot</a>
+        </div>
+      </div>
+      <img class="mascot" src="assets/minutes.png" width="1254" height="1254" alt="" fetchpriority="high">
+    </section>
+
+    <section id="how" class="blue">
+      <div class="wrap block">
+        <h2 class="center">How it works</h2>
+        <p class="center">The skill gives your AI assistant a set of instructions for writing minutes.</p>
+        <ol class="steps">
+          <li>
+            <svg viewBox="0 0 100 90" aria-hidden="true">
+              <g transform="rotate(-9 50 45)"><path fill="#fff" d="M22 13h55v69H22z"/><path d="M22 25h55M34 8v10M48 8v10M63 8v10"/><path stroke="#244fff" d="M32 37h32M32 47h25M32 57h28M32 67h17"/></g>
+              <path fill="#ffdc53" d="m56 72 4-15 26-30 9 8-26 30z"/><path d="m60 57 9 8m11-31 9 8"/>
+            </svg>
+            <h3>Share your notes</h3>
+            <p>After you <a href="#install">install the skill</a>, paste your notes or attach a transcript in your assistant. Add the agenda if you have one.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 100 90" aria-hidden="true">
+              <path fill="#fff" d="M9 17h73v49H42L24 81V66H9z"/><path stroke="#244fff" d="m20 31 4 4 7-9m-11 22 4 4 7-9M39 32h27M39 49h19"/>
+              <path fill="#ffdc53" d="M79 42Q80 60 96 62Q81 63 79 82Q76 64 62 62Q78 59 79 42Z"/>
+            </svg>
+            <h3>Ask for a draft</h3>
+            <p>Ask the skill to draft minutes in agenda order. It pulls out motions, votes, decisions, and assignments.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 100 90" aria-hidden="true">
+              <g transform="rotate(8 50 45)"><path fill="#fff" d="M21 9h43l14 14v57H21z"/><path d="M64 9v14h14M32 29h20M32 40h31M32 51h18M32 62h12"/></g>
+              <circle cx="70" cy="62" r="20" fill="#244fff"/><path stroke="white" d="m60 62 7 7 14-16"/>
+              <path d="m80 17 4-9m2 16 9-4"/>
+            </svg>
+            <h3>Review and share</h3>
+            <p>Check the draft against your notes. Ask for corrections, then request an editable Word file if your app supports it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap block" id="example">
+      <h2>From notes to minutes</h2>
+      <p>See how the skill handles a fictional garden club meeting. Pick an agenda item to compare both versions.</p>
+      <div class="choices" role="group" aria-label="Example topic" hidden>
+        <button aria-pressed="true" data-topic="roof">Roof repair</button>
+        <button aria-pressed="false" data-topic="sale">Plant sale</button>
+        <button aria-pressed="false" data-topic="water">Water bill</button>
+      </div>
+      <div class="comparison" aria-live="polite">
+        <article id="roof">
+          <div><h3>Rough notes</h3><p>Roofer says about $1,800. Joy moved up to $2,000 for the shed roof, Raj seconded. Passed 4–1, one abstained. Sam to call this week.</p></div>
+          <div><h3>Draft minutes</h3><p>The roofer estimated $1,800. Joy moved to approve <mark>up to $2,000</mark> for the shed roof. Raj seconded. Four voted in favor, one opposed, and one abstained. The motion passed. Sam will call the roofer this week.</p></div>
+        </article>
+        <article id="sale">
+          <div><h3>Rough notes</h3><p>Looking at May 16 for the plant sale. Library lot free that day. Need a form. Joy says she’ll send it in by March 20. Maybe seedlings too?</p></div>
+          <div><h3>Draft minutes</h3><p>The club plans to hold the plant sale on May 16 in the library lot. <mark>Joy will submit the event form by March 20.</mark> Members suggested selling seedlings.</p></div>
+        </article>
+        <article id="water">
+          <div><h3>Rough notes</h3><p>New city water rate. Bill could jump 15% or so. Let’s come back to it in April. Nobody needs to do anything yet.</p></div>
+          <div><h3>Draft minutes</h3><p>The city raised its water rate. The club’s bill may rise by about 15%. Members will review the bill in April. <mark>No action was taken.</mark></p></div>
+        </article>
+      </div>
+      <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/examples/sample-meeting/expected-minutes.md">Read the full sample minutes</a>
+    </section>
+
+    <figure class="wrap testimonial">
+      <blockquote>
+        <p>“It used to take me 45 to 90 minutes to type up the minutes from a two-hour meeting. Now, with the transcript and this skill, I can have a draft ready <mark>within 15 minutes.</mark></p>
+        <p>I email the draft to committee members for review while the meeting is still fresh in everyone’s mind. That cuts down on the time we spend reviewing and approving the minutes at our next meeting.”</p>
+      </blockquote>
+      <figcaption>Creator of Committee Meeting Skill</figcaption>
+    </figure>
+
+    <section class="blue" id="install">
+      <div class="wrap block split">
+        <div>
+          <h2>Install the skill</h2>
+          <p>Download the free ZIP file, then choose your assistant. Keep the ZIP closed for Claude and ChatGPT.</p>
+          <a class="ts-button" href="https://github.com/gogorichie/committee-meeting-skill/releases/download/v1.0.0/committee-meeting-skill-v1.0.0.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>Download skill ZIP</a>
+          <small>Version 1.0.0 · <a href="https://github.com/gogorichie/committee-meeting-skill/releases">All releases</a></small>
+        </div>
+        <div class="guides">
+          <details id="claude" name="platform" open>
+            <summary><img src="assets/claude.svg" alt="">Claude</summary>
+            <ol>
+              <li>In Claude’s settings, enable code execution and file creation.</li>
+              <li>Open <strong>Plugins → Add → Upload plugin</strong>. In the older layout, use <strong>Customize → Skills → + → Create skill → Upload a skill</strong>.</li>
+              <li>Select the ZIP. Make sure the skill is enabled, then open a chat and ask for <code>committee-meeting-skill</code> by name.</li>
+            </ol>
+            <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude’s skills guide</a>
+          </details>
+          <details id="chatgpt" name="platform">
+            <summary><img src="assets/openai.svg" alt="">ChatGPT</summary>
+            <ol>
+              <li>Open <strong>Skills → Add → Upload from your computer</strong>. If you don’t see this option, check with your workspace admin. Access varies by workspace.</li>
+              <li>Select the ZIP, review the instructions, and finish installing.</li>
+              <li>Check <strong>Installed</strong>. In a new chat, type <code>@</code> and select <code>committee-meeting-skill</code> before adding your request.</li>
+            </ol>
+            <a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt">ChatGPT’s skills guide</a>
+          </details>
+          <details id="copilot" name="platform">
+            <summary><img src="assets/githubcopilot.svg" alt="">GitHub Copilot</summary>
+            <ol>
+              <li>Open a project in VS Code with GitHub Copilot enabled. Unzip the download.</li>
+              <li>In the project, create <code>.github/skills/</code> if needed. Copy the whole <code>committee-meeting-skill</code> folder into it. Check for <code>.github/skills/committee-meeting-skill/SKILL.md</code>.</li>
+              <li>Start a new Copilot Chat in that project. Type <code>/committee-meeting-skill</code>, select the skill, then add your request. Keep real notes out of Git.</li>
+            </ol>
+            <a href="https://github.com/microsoft/vscode-docs/blob/main/docs/agent-customization/agent-skills.md">VS Code’s skills guide</a>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="try" class="wrap block split">
+      <div>
+        <h2>Try a meeting</h2>
+        <p>Select the installed skill and paste this fictional example into your chat. You can test it before sharing any real records.</p>
+      </div>
+      <div class="prompt">
+        <p id="sample">Use committee-meeting-skill to draft minutes in chat for the Riverside Garden Club meeting on March 9, 2026. Dan led the meeting. A roofer estimated $1,800 to replace the shed roof. Joy moved to approve up to $2,000. Raj seconded. Four in favor, one opposed, one abstained. Motion passed. Sam will call the roofer this week.</p>
+        <button class="ts-button" id="copy" hidden>Copy prompt</button>
+        <span role="status"></span>
+      </div>
+    </section>
+    <section class="wrap split check">
+      <h2>Check your draft</h2>
+      <div>
+        <p>Compare the reply with the notes. The wording can vary. Look for these three facts.</p>
+        <ul>
+          <li>The estimate was $1,800. The club approved up to $2,000.</li>
+          <li>The vote passed 4–1 with one abstention.</li>
+          <li>Sam will call the roofer this week.</li>
+        </ul>
+        <p>To practice a correction, reply “Sam’s full name is Sam Ortiz. Please update the minutes.” Check that the vote and spending limit stayed the same.</p>
+      </div>
+    </section>
+    <section class="follow">
+      <div class="wrap block split">
+        <h2>At the next meeting</h2>
+        <div>
+          <p>Give the skill the approved minutes and your latest notes for the same group. Label each meeting by date, then try this question.</p>
+          <blockquote>“Did Sam reach the roofer? List open tasks, who owns each one, and what we still need to confirm.”</blockquote>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="wrap block split">
+      <h2>Common questions</h2>
+      <div>
+        <details><summary>Do I need a transcript?</summary>
+          <p>Rough notes work. Include the meeting date, who attended, and what people decided. With just an agenda, ask for an outline to fill in during the meeting.</p>
+        </details>
+        <details><summary>Can I use private meeting notes?</summary>
+          <p>Use only a workspace your organization approves. Remove unnecessary personal details. Keep closed-session records separate and review the draft before sharing. Read the <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/skills/committee-meeting-skill/PRIVACY.md">privacy guide</a> first.</p>
+        </details>
+        <details><summary>What if I can’t create a Word file?</summary>
+          <p>Ask for the minutes in chat, then copy the draft into your document editor. Check the page breaks and formatting before you share it.</p>
+        </details>
+        <details><summary>Does it send the minutes automatically?</summary>
+          <p>No. Sending email, creating tasks, or updating a calendar requires a separate request and a connected service. You can ask for a preview in chat first.</p>
+        </details>
+        <details><summary>Is the skill free?</summary>
+          <p>Yes. The skill is free to download. Your assistant may require a paid plan or permission from your workspace admin to install skills.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="assets/checklist.svg" alt="" width="30" height="32">Committee Meeting Skill</a>
+    <a href="guide.html">User guide</a>
+    <a href="#install">Install</a>
+    <a href="https://github.com/gogorichie/committee-meeting-skill">GitHub</a>
+    <a href="assets/credits.txt">Credits</a>
+  </footer>
+</body>
+</html>

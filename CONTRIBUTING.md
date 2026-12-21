@@ -29,6 +29,7 @@ python -B -m unittest discover -s tests -p 'test_release.py' -v
 - Run the [sample meeting](examples/sample-meeting/README.md) and any relevant [accuracy cases](examples/record-accuracy/README.md). Compare decisions, amounts, owners and dates. Keep test connections offline. Use simulated tools for follow-ups.
 - If the output changes, render representative DOCX files with LibreOffice or a document renderer. Inspect each page for clipping, blank pages, awkward breaks and correct draft footers. Check that the general copy contains no restricted details.
 - Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), such as `fix: keep the original motion outcome` or `feat: add a vote summary`. Update [Unreleased](CHANGELOG.md#unreleased) for user-facing changes.
+- If Codex, ChatGPT, or another OpenAI tool helped create the change, end each affected commit message with the trailer `AI-Tool: Codex`. Leave a blank line before the trailers.
 - After committing locally, run `python scripts/release.py v1.0.0-rc.1` as a dry run. It reads the committed revision. It checks the packaged references, YAML, skill name and license. Review the ZIP contents and generated notes in `output/`.
 
 Open a pull request against `main`. Link the issue and state what you checked, what passed and what you could not test. See [the release guide](RELEASING.md) for version and publishing steps.
@@ -36,3 +37,13 @@ Open a pull request against `main`. Link the issue and state what you checked, w
 ## Dependency updates
 
 [Dependabot](.github/dependabot.yml) checks GitHub Actions and [Python release tools](requirements.txt) on the first day of each month at 8 a.m. Central time. It groups available version updates into one pull request. Keep Python version pins in that file so contributors and the release workflow use the same versions. Review the upstream changes and run the checks above before merging an update.
+
+## GitHub Pages guide
+
+The public guide lives in [docs/index.html](docs/index.html). It needs no build step.
+Serve the site locally with `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`.
+Check the assistant guides, ZIP link, example topics and copy button on narrow and wide screens.
+
+For GitHub Pages, choose **Deploy from a branch** and select **main** and **/docs**.
+Keep asset paths relative so they work under the repository name. When updating the
+featured release, change both the ZIP link and the displayed version in the guide.
