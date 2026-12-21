@@ -93,6 +93,12 @@ article div { padding: clamp(24px, 3.6vw, 54px); background: #fff5c8 }
 article div + div { background: white; border-left: 1.5px solid var(--ink) }
 article p { font-size: 20px }
 mark { color: inherit; background: #ffea82 }
+.testimonial { max-width: 800px; margin-block: 0 clamp(54px, 6vw, 98px) }
+.testimonial blockquote { margin: 0; text-wrap: pretty }
+.testimonial p:first-child { font-size: 1.12em; font-weight: 715; letter-spacing: -.035em }
+.testimonial mark { white-space: nowrap }
+.testimonial p + p { font-size: clamp(18px, 1.6vw, 22px); font-weight: 480; line-height: 1.5; letter-spacing: normal }
+.testimonial figcaption { margin-top: 20px; color: #193bc9; font-size: 16px; font-weight: 700 }
 .split { display: grid; grid-template-columns: 38% 54%; justify-content: space-between; align-items: start }
 #install .ts-button { margin: 28px 0 13px }
 small { font-size: 15px }
