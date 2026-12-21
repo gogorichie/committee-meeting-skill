@@ -35,4 +35,4 @@ Open a pull request against `main`. Link the issue and state what you checked, w
 
 ## Dependency updates
 
-[Dependabot](.github/dependabot.yml) checks GitHub Actions and [Python release tools](requirements.txt) weekly. Keep Python version pins in that file so contributors and the release workflow use the same versions. Review the upstream changes and run the checks above before merging an update.
+[Dependabot](.github/dependabot.yml) checks GitHub Actions and [Python release tools](requirements.txt) on the first day of each month at 8 a.m. Central time. It groups available version updates into one pull request. Keep Python version pins in that file so contributors and the release workflow use the same versions. Review the upstream changes and run the checks above before merging an update.
