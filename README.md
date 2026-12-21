@@ -98,7 +98,7 @@ The [record accuracy cases](examples/record-accuracy/README.md) cover absent cha
 
 - [Behavior tests](tests/EVALUATION.md) run five made-up meetings, from a church committee to a school board, and grade each draft against expected facts. [Results](tests/results/) record what passed on each tested version.
 - [validate_docx.py](skills/committee-meeting-skill/scripts/validate_docx.py) checks a Word file's page setup, fonts, spacing and footer.
-- Every pull request runs the [repository checks](tests/README.md): skill metadata, Markdown, links, Word formatting and private files.
+- Every pull request with changes outside `docs/` runs the [repository checks](tests/README.md): skill metadata, Markdown, links, Word formatting and private files.
 
 ## Contribute and release
 
