@@ -61,4 +61,4 @@ These runs tag the newest commit on `main` and publish it. They pick the next pa
 
 ## Check a published release
 
-Check the release points to the expected commit. Compare the downloaded ZIP checksum with a dry run. Edit the generated notes for clarity, remove duplicates and include migration steps. If a release has a problem, ship a fix in a new version. If the workflow fails, inspect the job log and any leftover draft before retrying. Users can [roll back](README.md#update-or-roll-back) to a previous clean ZIP.
+Check the release points to the expected commit. Compare the downloaded ZIP checksum with a dry run. Edit the generated notes for clarity, remove duplicates and include migration steps. If a release has a problem, ship a fix in a new version. If the workflow fails, inspect the job log and any leftover draft before retrying. Users can [roll back](https://gogorichie.github.io/committee-meeting-skill/guide.html#updates) to a previous clean ZIP.

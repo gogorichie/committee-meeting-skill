@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Committee Meeting Skill | User guide</title>
+  <meta name="description" content="Turn committee notes into draft minutes. Compare a sample, install the free skill in Claude, ChatGPT or GitHub Copilot, and try your first prompt.">
+  <link rel="icon" href="assets/checklist.svg">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="menu.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="index.html"><img src="assets/checklist.svg" alt="" width="36" height="38">Committee Meeting Skill</a>
+    <button id="toggle" aria-expanded="false" aria-controls="links" hidden>Menu</button>
+    <nav id="links" aria-label="Main">
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#example">Example</a>
+      <a href="index.html#install">Install</a>
+      <a href="#main" aria-current="page">User guide</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="github" href="https://github.com/gogorichie/committee-meeting-skill"><img src="assets/github.svg" alt="" width="21" height="21">GitHub</a>
+    </nav>
+  </header>
+  <main class="wrap guide" id="main">
+    <h1>User guide</h1>
+    <p>New here? <a href="index.html#install">Install the skill in Claude, ChatGPT or GitHub Copilot</a>, then <a href="index.html#try">try a fictional meeting</a>.</p>
+    <nav aria-label="Guide topics">
+      <a href="#minutes">Draft minutes</a>
+      <a href="#privacy">Private records</a>
+      <a href="#next">Next meeting</a>
+      <a href="#follow">Follow-ups</a>
+      <a href="#tools">Claude Code and Codex</a>
+      <a href="#updates">Updates</a>
+    </nav>
+    <section id="minutes">
+      <h2>Draft and review minutes</h2>
+      <p>Start with the meeting name, date, agenda and notes. If you only have the agenda, ask for an outline to fill in as people speak.</p>
+      <blockquote>“Draft concise minutes in agenda order. For each topic, give the update, decision and next action. Flag anything I need to confirm.”</blockquote>
+      <ul>
+        <li>Check who led the meeting, attendance, guests, quorum and closing time. Include traditions and reports only if they happened.</li>
+        <li>Compare each <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/skills/committee-meeting-skill/references/motions.md">motion and vote</a> with the record. Check spending limits, names, deadlines and who can act.</li>
+        <li>Correct any mistakes in chat. Ask for a revised draft and check that earlier corrections still appear.</li>
+      </ul>
+      <p>Try the <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/examples/sample-meeting/README.md">sample agenda and transcript</a>. Practice spotting a <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/examples/vote-count-mismatch/README.md">vote count that exceeds attendance</a> or <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/examples/record-accuracy/README.md">conflicting records</a>.</p>
+      <h3>Get a Word copy</h3>
+      <p>Ask for an editable Word document. Two pages is a goal, and longer meetings may need more space. If your assistant can’t create files, copy the minutes from chat.</p>
+      <p>For local use, the skill can use Python with <code>python-docx</code> when document tools are missing. The <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/skills/committee-meeting-skill/scripts/validate_docx.py">Word checker</a> reviews page settings, fonts, spacing and footers. A renderer such as LibreOffice lets the assistant inspect pages. If it only checked settings, review the layout yourself.</p>
+    </section>
+    <section id="privacy">
+      <h2>Protect private records</h2>
+      <p>Check your organization’s rules and your app’s access and retention settings before uploading files. Remove personal details the minutes don’t need. Never put real records in public issues, pull requests or tests.</p>
+      <p>Record when a <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/skills/committee-meeting-skill/references/confidentiality.md">closed session</a> happened. Keep the discussion out of general minutes. Request a separate confidential record only if authorized.</p>
+      <h3>Keep names and preferences by group</h3>
+      <p>In a local checkout, put real agendas and transcripts in <code>private/</code>. Follow the <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/skills/committee-meeting-skill/references/local/README.md">name list guide</a> to save confirmed spellings under <code>skills/committee-meeting-skill/references/local/</code>. Run <code>bash tests/check-ignore.sh</code> to check the ignore rules.</p>
+      <p>Copy the <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/skills/committee-meeting-skill/assets/profile.example.yaml">sample profile</a> outside the repository and installed skill. Set your group’s layout, agenda order, filenames and preferred services. Use that <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/skills/committee-meeting-skill/references/profiles.md">private profile</a> only for that group.</p>
+    </section>
+    <section id="next">
+      <h2>Prepare for the next meeting</h2>
+      <p>Provide the approved minutes and latest notes for the same group. Label each meeting by date and identify the approved copy. Keep your originals in an approved workspace.</p>
+      <ul>
+        <li>“Compare the April minutes with the May notes. What changed? What still needs confirmation?”</li>
+        <li>“List open tasks with the owner, due date and latest update. Show any reassignments.”</li>
+        <li>“Draft the next editable agenda. Leave off completed work. Add the garden proposal and mark the proposed date tentative.”</li>
+      </ul>
+      <p>Missing updates stay unconfirmed. The approved minutes stay unchanged. <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/examples/between-meetings/README.md">Practice with two fictional meetings</a>.</p>
+    </section>
+    <section id="follow">
+      <h2>Request a follow-up</h2>
+      <p>Drafting minutes sends nothing. External actions require a connected service and a direct request. To check first, ask for a preview in chat without making changes.</p>
+      <ul>
+        <li><strong>Board summary.</strong> “Summarize decisions, costs, pending approvals and next steps in chat. Keep the full minutes unchanged.”</li>
+        <li><strong>Outlook.</strong> “Check the recipients and save a draft with the corrected general minutes attached. Do not send.” Sending takes a separate request.</li>
+        <li><strong>Todoist.</strong> “Check owners, projects, dates and duplicates. Create tasks assigned to me. Show what you added, skipped or need me to clarify.”</li>
+        <li><strong>Calendar.</strong> “Move the existing meeting to the confirmed time. Ask before inviting anyone or changing the whole series.”</li>
+      </ul>
+      <p>See the <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/skills/committee-meeting-skill/references/follow-ups.md">follow-up guide</a> and <a href="https://github.com/gogorichie/committee-meeting-skill/blob/main/tests/follow-ups.md">practice cases</a>.</p>
+    </section>
+    <section id="tools">
+      <h2>Install in Claude Code or Codex</h2>
+      <p>Download the versioned ZIP from <a href="https://github.com/gogorichie/committee-meeting-skill/releases">Releases</a>. Extract and review the folder. Keep all support files, including the hidden <code>references/local/.gitignore</code>. Choose one location per tool.</p>
+      <h3><a href="https://code.claude.com/docs/en/skills">Claude Code</a></h3>
+      <p>Copy the folder into <code>~/.claude/skills/</code> for personal use or <code>.claude/skills/</code> inside one project. Open that project and type <code>/committee-meeting-skill</code> followed by your request.</p>
+      <h3><a href="https://developers.openai.com/codex/skills/">Codex</a></h3>
+      <p>Copy the folder into <code>~/.agents/skills/</code> for personal use or <code>.agents/skills/</code> inside one repository. Find it with <code>/skills</code> or type <code>$committee-meeting-skill</code>. Restart Codex if needed.</p>
+      <p>In either tool, check that <code>committee-meeting-skill/SKILL.md</code> sits directly under the skills directory. Avoid a second nested folder. <a href="index.html#try">Test the installation</a>.</p>
+    </section>
+    <section id="updates">
+      <h2>Update or roll back</h2>
+      <p>Keep the previous clean ZIP and back up private name lists separately. Use your chat app’s update option or remove the old personal copy and upload the new ZIP. In a coding tool, replace the folder in the same location.</p>
+      <p>Restore private lists only in your approved workspace. Repeat the <a href="index.html#try">fictional meeting check</a>. To roll back, repeat these steps with the earlier ZIP.</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="index.html">Committee Meeting Skill</a>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

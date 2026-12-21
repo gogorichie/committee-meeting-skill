@@ -177,3 +177,13 @@ footer .brand { margin-right: auto; font-size: 19px }
 @media (prefers-reduced-motion: reduce) {
   .ts-button { transition: none }
 }
+
+.guide { max-width: 740px; padding-block: 55px 80px }
+.guide h1 { font-size: clamp(48px, 6vw, 76px); margin-bottom: 20px }
+.guide h2 { font-size: clamp(32px, 4vw, 44px) }
+.guide h3 { margin: 30px 0 12px }
+.guide section { margin-top: 54px }
+.guide nav { flex-flow: row wrap; gap: 12px 24px; padding: 22px; background: var(--pale); margin-top: 24px }
+.guide a { color: #193bc9; text-decoration: underline }
+.guide blockquote { padding-left: 20px; border-left: 4px solid var(--blue); font-size: 22px }
+.guide ul { padding-left: 24px }
