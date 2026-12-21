@@ -1,0 +1,24 @@
+# Fictional example only. Copy outside the skill folder before customizing.
+organization: Juniper Hill Association
+committee: Grounds Committee
+
+minutes:
+  attendance: separate_lists
+  opening: brief
+  closing: omit
+  target_pages: 2
+
+agenda_order:
+  - Opening
+  - Decisions
+  - Work updates
+  - New proposals
+  - Closing
+
+document:
+  format: docx
+  filename: "{date}-{committee}-{kind}"
+
+providers:
+  tasks: Todoist
+  email: Outlook

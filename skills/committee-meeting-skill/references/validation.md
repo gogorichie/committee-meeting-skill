@@ -9,6 +9,10 @@ Run this check privately before handing over a draft or revision. Compare each c
 - **Business.** Match each activity to evidence it happened. Check prior minutes approval separately from this draft. For each [motion](motions.md), verify the mover, seconder, final wording, result and any tally. Preserve the difference between a recommendation and permission to act.
 - **Numbers and actions.** Check amounts, units, estimates, spending limits, quantities, deadlines and dependencies. Verify each assignment and owner. Omit an unsupported owner even when the task itself is clear. Attribute reports of legal or insurance requirements to their source.
 
+## Check work across meetings
+
+For a [comparison, open-work list or agenda](continuity.md), verify the group and dates, prior approval and source of each carried item. Check for duplicate tasks, lost reassignments, changed deadlines and unconfirmed updates. Keep finished items out of the open list. Never turn a proposed agenda item into a past event.
+
 ## Check corrections and delivery
 
 1. Apply the latest explicit correction wherever the affected fact appears, including adjournment times. Check the title, body, tables, headers and footers, including first pages and later sections. Keep unrelated dates and deadlines intact. A name correction applies only to that person.

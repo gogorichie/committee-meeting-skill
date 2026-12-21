@@ -9,6 +9,8 @@ import unittest
 from unittest.mock import patch
 from zipfile import ZipFile
 
+import yaml
+
 from scripts import release as tool
 
 
@@ -58,6 +60,26 @@ class ReleaseTest(unittest.TestCase):
         self.run_cli("v1.0.0-rc.1")
         self.assertEqual(archive.read_bytes(), original)
         self.gh.assert_not_called()
+
+    def test_only_example_profile_ships(self):
+        local = tool.ROOT / "references/local/grounds.yaml"
+        local.write_text("organization: Private example")
+        self.run_cli("v1.0.0")
+        with ZipFile(Path("output") / f"{tool.NAME}-v1.0.0.zip") as archive:
+            self.assertNotIn(f"{tool.NAME}/references/local/grounds.yaml", archive.namelist())
+            for guide in ("profiles", "continuity"):
+                self.assertIn(f"{tool.NAME}/references/{guide}.md", archive.namelist())
+            profile = yaml.safe_load(archive.read(f"{tool.NAME}/assets/profile.example.yaml"))
+        self.assertEqual(
+            set(profile),
+            {"organization", "committee", "minutes", "agenda_order", "document", "providers"},
+        )
+        self.assertEqual(set(profile["providers"]), {"email", "tasks"})
+        self.assertEqual(profile["agenda_order"][1:4], ["Decisions", "Work updates", "New proposals"])
+        stem = profile["document"]["filename"].format(
+            date="2026-05-04", committee=profile["committee"].replace(" ", "-"), kind="minutes"
+        )
+        self.assertEqual(stem, "2026-05-04-Grounds-Committee-minutes")
 
     def test_notes_since_last_published_release(self):
         self.commit("fix(votes): check totals")
