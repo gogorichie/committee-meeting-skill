@@ -117,6 +117,18 @@ class ReleaseTest(unittest.TestCase):
         self.gh.return_value = json.dumps([dict(existing, assets=[])])
         self.run_cli("v1.0.0", "--draft")
         self.assertEqual(self.gh.call_args.args[:3], ("release", "upload", "v1.0.0"))
+        self.gh.reset_mock()
+        self.gh.return_value = json.dumps([existing])
+        self.run_cli("v1.0.0", "--publish")
+        self.assertEqual(self.gh.call_args.args[:2], ("release", "edit"))
+        self.assertIn("--draft=false", self.gh.call_args.args)
+
+    def test_publish_creates_a_public_release(self):
+        self.gh.side_effect = [json.dumps([]), "published"]
+        self.run_cli("v1.0.0", "--publish")
+        args = self.gh.call_args.args
+        self.assertEqual(args[:3], ("release", "create", "v1.0.0"))
+        self.assertNotIn("--draft", args)
 
     def test_unreviewed_files_fail_closed(self):
         (tool.ROOT / "references/local/roster.md").write_text("Fictional")
@@ -150,7 +162,7 @@ class ReleaseTest(unittest.TestCase):
             tool.git("tag", tag, self.sha)
         self.assertEqual(tool.next_tag(head), "v1.0.11")
         tool.git("tag", "-d", "v1.0.0", "v1.0.9", "v1.0.10")
-        self.assertEqual(tool.next_tag(head), "v0.1.0")
+        self.assertEqual(tool.next_tag(head), "v1.0.0")
 
     def test_only_supported_versions(self):
         for tag in ("v1", "v1.0", "v01.0.0", "v1.0.0-rc.0", "v1.2.3junk", "v1.2.3/foo"):

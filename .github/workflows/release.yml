@@ -70,9 +70,9 @@ jobs:
             git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "refs/tags/$tag"
           fi
           echo "name=$tag" >> "$GITHUB_OUTPUT"
-      - name: Build, verify and attach the ZIP to a draft
+      - name: Build, verify and publish the release with its ZIP
         if: steps.tag.outputs.name != ''
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.tag.outputs.name }}
-        run: python3 scripts/release.py "$TAG" --draft
+        run: python3 scripts/release.py "$TAG" --publish
