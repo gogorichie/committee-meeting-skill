@@ -18,6 +18,7 @@ python3 tests/test_validate_repo.py        # proves the check above catches mist
 npx --yes markdownlint-cli2@0.25.0 "**/*.md"   # Markdown style
 python3 tests/test_validate_docx.py        # Word format check on a good and a broken sample
 python3 tests/test_check_cross_org.py      # cross-organization check
+python3 tests/test_mock_followups.py       # simulated follow-up calls and rejected logs
 bash tests/check-ignore.sh                 # private files stay out of Git
 ```
 

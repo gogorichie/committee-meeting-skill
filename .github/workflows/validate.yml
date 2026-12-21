@@ -31,5 +31,7 @@ jobs:
         run: python3 tests/test_validate_docx.py
       - name: Check the cross-organization leak check
         run: python3 tests/test_check_cross_org.py
+      - name: Check the offline follow-up simulator
+        run: python3 tests/test_mock_followups.py
       - name: Check that private files stay out of Git
         run: bash tests/check-ignore.sh
