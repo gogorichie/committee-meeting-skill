@@ -112,6 +112,19 @@ def notes(revision, previous):
     return "\n".join(lines) + "\n"
 
 
+def next_tag(revision):
+    """Return the tag for a scheduled release, or None if the revision is already tagged."""
+    if any(VERSION.fullmatch(t) for t in git("tag", "--points-at", revision).splitlines()):
+        return None
+    finals = [t for t in git("tag", "--list", "v*").splitlines()
+              if VERSION.fullmatch(t) and "-rc." not in t]
+    if not finals:
+        # shortcut: starts below v1.0.0 so automation never claims the stable release.
+        return "v0.1.0"
+    major, minor, patch = max(tuple(map(int, t[1:].split("."))) for t in finals)
+    return f"v{major}.{minor}.{patch + 1}"
+
+
 def gh(*args):
     return subprocess.check_output(["gh", *args], text=True)
 
@@ -152,12 +165,17 @@ def draft(tag, revision, archive, note_file, existing):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("tag", help="vMAJOR.MINOR.PATCH or vMAJOR.MINOR.PATCH-rc.N")
+    parser.add_argument("tag", nargs="?", help="vMAJOR.MINOR.PATCH or vMAJOR.MINOR.PATCH-rc.N")
     parser.add_argument("--output", type=Path, default=Path("output"))
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--draft", action="store_true", help="Create a draft for a pushed tag")
     mode.add_argument("--previous", help="Previous release tag for a local dry run")
+    mode.add_argument("--next", action="store_true",
+                      help="Print the next patch tag for HEAD, or nothing if HEAD is tagged")
     args = parser.parse_args()
+    if args.next:
+        print(next_tag(git("rev-parse", "HEAD")) or "")
+        return
     if not VERSION.fullmatch(args.tag):
         parser.error("Invalid release tag")
     revision = git("rev-parse", "HEAD")

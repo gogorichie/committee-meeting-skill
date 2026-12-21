@@ -53,6 +53,12 @@ The notes cover non-merge commits since the most recently published supported ta
 
 Rerunning the same workflow leaves published releases and complete drafts alone. It can attach a missing ZIP to the matching draft. Inspect any incomplete upload or unexpected target manually. Never overwrite a published asset.
 
+## Weekly and manual drafts
+
+The workflow also runs every Sunday at 6 PM Central Standard Time. GitHub schedules in UTC, so it runs at 7 PM during daylight time. It can start a few minutes late. You can also start it from the **Actions** tab with **Run workflow** on `main`.
+
+These runs tag the newest commit on `main` and create a draft. They pick the next patch version, such as `v1.0.4` after `v1.0.3`. The first one is `v0.1.0`. Type a tag to choose a minor, major or candidate version instead. If `main` already has a release tag, the scheduled run does nothing. Every pushed tag is public, so review each draft before publishing it.
+
 ## Publish by hand
 
 Check the draft points to the reviewed commit. Compare the downloaded ZIP checksum with the dry run. Edit the generated notes for clarity, remove duplicates and include migration steps. Only publish after checking the evidence above. If the workflow fails, inspect the job log and the draft before retrying. Users can [roll back](README.md#update-or-roll-back) to a previous clean ZIP.

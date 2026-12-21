@@ -141,6 +141,17 @@ class ReleaseTest(unittest.TestCase):
                     self.run_cli("v1.0.0")
                 self.assertFalse(list(Path("output").glob("*.zip")))
 
+    def test_next_scheduled_tag(self):
+        self.assertIsNone(tool.next_tag(self.sha))
+        self.commit("fix: later change")
+        head = tool.git("rev-parse", "HEAD")
+        self.assertEqual(tool.next_tag(head), "v1.0.1")
+        for tag in ("v1.0.9", "v1.0.10", "v1.1.0-rc.1"):
+            tool.git("tag", tag, self.sha)
+        self.assertEqual(tool.next_tag(head), "v1.0.11")
+        tool.git("tag", "-d", "v1.0.0", "v1.0.9", "v1.0.10")
+        self.assertEqual(tool.next_tag(head), "v0.1.0")
+
     def test_only_supported_versions(self):
         for tag in ("v1", "v1.0", "v01.0.0", "v1.0.0-rc.0", "v1.2.3junk", "v1.2.3/foo"):
             self.assertIsNone(tool.VERSION.fullmatch(tag))
