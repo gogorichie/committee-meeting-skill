@@ -18,6 +18,7 @@ python3 tests/test_validate_repo.py        # proves the check above catches mist
 npx --yes markdownlint-cli2@0.25.0 "**/*.md"   # Markdown style
 python3 tests/test_validate_docx.py        # Word format check on a good and a broken sample
 python3 tests/test_check_cross_org.py      # cross-organization check
+python3 tests/test_mock_followups.py       # simulated follow-up calls and rejected logs
 bash tests/check-ignore.sh                 # private files stay out of Git
 ```
 
@@ -53,3 +54,5 @@ Keep previews in `output/`. Git ignores `output/`, `.pdf` and `page-*.png`, so p
 ## Check behavior
 
 [EVALUATION.md](EVALUATION.md) explains how to run the made-up meetings and grade the drafts. Results are in [results/](results/).
+
+Run the [optional follow-up cases](follow-ups.md) with the offline simulator to check summaries, distribution, tasks and scheduling.

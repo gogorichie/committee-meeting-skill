@@ -71,6 +71,19 @@ Ask for just the output you need. A missing update stays unconfirmed. Finished w
 
 For optional defaults, copy the [fictional YAML profile](skills/committee-meeting-skill/assets/profile.example.yaml) outside the repository and the installed skill. Set the group, layout, agenda order, file naming and preferred providers. Supply the private copy for that group only. See [profile settings](skills/committee-meeting-skill/references/profiles.md) and [try two fictional meetings](examples/between-meetings/README.md).
 
+## Optional follow-ups
+
+Ask for the one you need. Drafting minutes or an agenda leaves your mailbox, tasks and calendar alone.
+
+| Request | What happens |
+| --- | --- |
+| “Summarize these draft minutes for the board.” | Get a short draft in chat with decisions, costs, pending approvals and next steps. The full minutes stay unchanged. |
+| “Save an Outlook draft for the committee with the corrected minutes. Do not send.” | Check recipients, attach the current general copy and save the draft for review. Sending takes a separate request. |
+| “Create Todoist tasks for everything assigned to me in these minutes.” | Check the owner, project, due dates and existing tasks. Report what was created, skipped or needs clarification. |
+| “Move the next meeting on the committee calendar to the confirmed new time.” | Find the original event and update it once. Ask before inviting anyone or changing a series. |
+
+External actions need a connected service and a direct request. For a preview, ask to see the proposed changes in chat. See the [follow-up guide](skills/committee-meeting-skill/references/follow-ups.md) and [fictional practice cases](tests/follow-ups.md).
+
 ## Keep a name list
 
 Transcripts often mishear names. Add a file for your group to `skills/committee-meeting-skill/references/local/`. Put real agendas and transcripts in a `private/` folder. The [folder guide](skills/committee-meeting-skill/references/local/README.md) shows the format. Git ignores your files there, so real names stay off GitHub.

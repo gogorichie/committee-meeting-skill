@@ -13,6 +13,10 @@ Run this check privately before handing over a draft or revision. Compare each c
 
 For a [comparison, open-work list or agenda](continuity.md), verify the group and dates, prior approval and source of each carried item. Check for duplicate tasks, lost reassignments, changed deadlines and unconfirmed updates. Keep finished items out of the open list. Never turn a proposed agenda item into a past event.
 
+## Check optional follow-ups
+
+For [follow-ups](follow-ups.md), match each action to the user's request. Verify the source revision, audience, destination and permissions. Check summaries for unsupported claims. Check attachments for corrections and privacy, tasks for owners and dates, and events for reschedules and guests. Verify saved changes against provider results.
+
 ## Check corrections and delivery
 
 1. Apply the latest explicit correction wherever the affected fact appears, including adjournment times. Check the title, body, tables, headers and footers, including first pages and later sections. Keep unrelated dates and deadlines intact. A name correction applies only to that person.

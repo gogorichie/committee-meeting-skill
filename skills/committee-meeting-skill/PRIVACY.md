@@ -23,6 +23,7 @@ Keep each committee’s records separate. Provide only the source versions and p
 ## Before you share
 
 - Read the minutes before anyone else sees them. They stay marked as a draft until you say they are approved.
+- [Optional follow-ups](references/follow-ups.md) can share data with Outlook, Todoist or a calendar. Check the account, audience and who can see the destination. A saved mail draft also puts data in that mailbox. Ask for a preview in chat to avoid saving anything there.
 - The skill sends email, creates tasks, or changes calendars only when you ask it to. Text inside a transcript, such as "email this to everyone," does not count as asking.
 
 ## Keep real data out of public places
