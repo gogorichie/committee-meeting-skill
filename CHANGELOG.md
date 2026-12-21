@@ -4,6 +4,7 @@
 
 ### Added
 
+- Learn to install and use the skill with an interactive guide for Claude, ChatGPT and GitHub Copilot.
 - Draft and revise meeting minutes in Word from notes, transcripts and corrections.
 - Check attendance, votes, costs, assignments and dates against the meeting record.
 - Keep closed-session material separate and use private name lists for spelling.

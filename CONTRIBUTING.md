@@ -37,3 +37,13 @@ Open a pull request against `main`. Link the issue and state what you checked, w
 ## Dependency updates
 
 [Dependabot](.github/dependabot.yml) checks GitHub Actions and [Python release tools](requirements.txt) on the first day of each month at 8 a.m. Central time. It groups available version updates into one pull request. Keep Python version pins in that file so contributors and the release workflow use the same versions. Review the upstream changes and run the checks above before merging an update.
+
+## GitHub Pages guide
+
+The public guide lives in [docs/index.html](docs/index.html). It needs no build step.
+Serve the site locally with `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`.
+Check the assistant guides, ZIP link, example topics and copy button on narrow and wide screens.
+
+For GitHub Pages, choose **Deploy from a branch** and select **main** and **/docs**.
+Keep asset paths relative so they work under the repository name. When updating the
+featured release, change both the ZIP link and the displayed version in the guide.
