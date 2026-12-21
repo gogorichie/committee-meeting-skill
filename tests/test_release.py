@@ -67,7 +67,7 @@ class ReleaseTest(unittest.TestCase):
         self.run_cli("v1.0.0")
         with ZipFile(Path("output") / f"{tool.NAME}-v1.0.0.zip") as archive:
             self.assertNotIn(f"{tool.NAME}/references/local/grounds.yaml", archive.namelist())
-            for guide in ("profiles", "continuity"):
+            for guide in ("profiles", "continuity", "follow-ups"):
                 self.assertIn(f"{tool.NAME}/references/{guide}.md", archive.namelist())
             profile = yaml.safe_load(archive.read(f"{tool.NAME}/assets/profile.example.yaml"))
         self.assertEqual(

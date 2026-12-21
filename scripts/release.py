@@ -22,7 +22,7 @@ FILES = (
     "SKILL.md", "LICENSE", "PRIVACY.md", "agents/openai.yaml",
     "assets/profile.example.yaml",
     "references/confidentiality.md", "references/continuity.md", "references/format.md",
-    "references/profiles.md",
+    "references/follow-ups.md", "references/profiles.md",
     "references/motions.md", "references/validation.md",
     "references/local/.gitignore", "references/local/README.md",
     "scripts/validate_docx.py",

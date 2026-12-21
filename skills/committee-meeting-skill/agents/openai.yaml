@@ -1,4 +1,4 @@
 interface:
   display_name: "Committee Meeting Minutes"
-  short_description: "Draft minutes, compare meetings and plan the next agenda"
+  short_description: "Draft minutes, compare meetings and handle optional follow-ups"
   default_prompt: "Use $committee-meeting-skill to draft concise minutes and check the facts against my meeting records."

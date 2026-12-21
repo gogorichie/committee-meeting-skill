@@ -53,3 +53,5 @@ Keep previews in `output/`. Git ignores `output/`, `.pdf` and `page-*.png`, so p
 ## Check behavior
 
 [EVALUATION.md](EVALUATION.md) explains how to run the made-up meetings and grade the drafts. Results are in [results/](results/).
+
+Run the [optional follow-up cases](follow-ups.md) with the offline simulator to check summaries, distribution, tasks and scheduling.
