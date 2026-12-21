@@ -44,6 +44,7 @@ The public guide lives in [docs/index.html](docs/index.html). It needs no build 
 Serve the site locally with `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`.
 Check the assistant guides, ZIP link, example topics and copy button on narrow and wide screens.
 
-For GitHub Pages, choose **Deploy from a branch** and select **main** and **/docs**.
+In **Settings → Pages**, select **GitHub Actions** as the source. The [Pages workflow](.github/workflows/pages.yml) publishes only `docs/` when that folder or the workflow changes on `main`. To redeploy, open **Actions → Deploy GitHub Pages → Run workflow** and select `main`.
+
 Keep asset paths relative so they work under the repository name. When updating the
 featured release, change both the ZIP link and the displayed version in the guide.
