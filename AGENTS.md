@@ -3,6 +3,7 @@
 - Keep the minutes concise: updates, decisions, and next actions.
 - Write documentation at an eighth-grade reading level.
 - Follow Conventional Commits for every commit, such as `feat: add a minutes example` or `fix: preserve confirmed name spellings`.
+- When Codex, ChatGPT, or another OpenAI tool helps create a change, add `AI-Tool: Codex` once as a trailer at the end of each affected commit message. Leave a blank line before the trailers.
 - Keep the skill in `skills/committee-meeting-skill` and keep its UI metadata consistent with its instructions.
 - Preserve explicit user corrections and distinguish discussion from approval.
 - Keep real names in `skills/committee-meeting-skill/references/local/` and other real meeting files in `private/`. Git ignores both. Use made-up people in examples.

@@ -29,6 +29,7 @@ python -B -m unittest discover -s tests -p 'test_release.py' -v
 - Run the [sample meeting](examples/sample-meeting/README.md) and any relevant [accuracy cases](examples/record-accuracy/README.md). Compare decisions, amounts, owners and dates. Keep test connections offline. Use simulated tools for follow-ups.
 - If the output changes, render representative DOCX files with LibreOffice or a document renderer. Inspect each page for clipping, blank pages, awkward breaks and correct draft footers. Check that the general copy contains no restricted details.
 - Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), such as `fix: keep the original motion outcome` or `feat: add a vote summary`. Update [Unreleased](CHANGELOG.md#unreleased) for user-facing changes.
+- If Codex, ChatGPT, or another OpenAI tool helped create the change, end each affected commit message with the trailer `AI-Tool: Codex`. Leave a blank line before the trailers.
 - After committing locally, run `python scripts/release.py v1.0.0-rc.1` as a dry run. It reads the committed revision. It checks the packaged references, YAML, skill name and license. Review the ZIP contents and generated notes in `output/`.
 
 Open a pull request against `main`. Link the issue and state what you checked, what passed and what you could not test. See [the release guide](RELEASING.md) for version and publishing steps.
