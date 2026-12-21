@@ -1,2 +1,2 @@
 # Tooling for the release script and its offline tests.
-PyYAML==6.0.3
+PyYAML==6.0.5
