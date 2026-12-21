@@ -1,6 +1,6 @@
 # Ship It
 
-The [release workflow](.github/workflows/release.yml) prepares a **draft**. A maintainer reviews the tested ZIP, notes and open issues before publishing. A tag is public as soon as you push it. Use a local dry run until the project is ready.
+The [release workflow](.github/workflows/release.yml) tests, builds and **publishes** a release. There is no draft step, so anything on `main` can ship on the next run. A tag is public as soon as it is pushed. Use a local dry run to check a change before it merges.
 
 ## Choose a version
 
@@ -36,7 +36,7 @@ The script reads the skill from the commit. An unexpected file, missing file or 
 3. For v1.0.0, check the live issues on [the roadmap](https://github.com/gogorichie/committee-meeting-skill/issues/6). Verify the other ten blockers, including the private history review and the full behavior tests. Record the package checks on [the packaging issue](https://github.com/gogorichie/committee-meeting-skill/issues/22). Hold public distribution until all blockers are resolved and verified.
 4. Review [Unreleased](CHANGELOG.md#unreleased), prepare the dated entry in the release PR and confirm the final revision on `main`. Repeat the dry run on that revision.
 
-## Prepare the GitHub draft
+## Tag a release by hand
 
 A maintainer with permission to push tags can tag the reviewed commit. These commands use example values. Set the actual tag and full reviewed commit ID first.
 
@@ -47,12 +47,18 @@ git merge-base --is-ancestor "$REVISION" origin/main &&
   git push origin "refs/tags/$TAG"
 ```
 
-GitHub Actions runs the privacy checks and offline tests, verifies the tag points to a commit on `main`, builds the ZIP and creates a draft. Candidate drafts are marked as pre-releases. The job uses GitHub CLI and needs write access to repository contents.
+GitHub Actions runs the privacy checks and offline tests, verifies the tag points to a commit on `main`, builds the ZIP and publishes the release. Candidates are marked as pre-releases. The job uses GitHub CLI and needs write access to repository contents.
 
 The notes cover non-merge commits since the most recently published supported tag reachable from the revision. For a first release they cover all such commits. Conventional Commit subjects with `!` or a `BREAKING CHANGE:` footer take priority. Other commits appear under features, fixes or other changes. Each links to its commit.
 
-Rerunning the same workflow leaves published releases and complete drafts alone. It can attach a missing ZIP to the matching draft. Inspect any incomplete upload or unexpected target manually. Never overwrite a published asset.
+Rerunning the same workflow leaves published releases alone. It can finish a draft left by an earlier failed run by attaching the missing ZIP and publishing it. Inspect any incomplete upload or unexpected target manually. Never overwrite a published asset.
 
-## Publish by hand
+## Weekly and manual releases
 
-Check the draft points to the reviewed commit. Compare the downloaded ZIP checksum with the dry run. Edit the generated notes for clarity, remove duplicates and include migration steps. Only publish after checking the evidence above. If the workflow fails, inspect the job log and the draft before retrying. Users can [roll back](README.md#update-or-roll-back) to a previous clean ZIP.
+The workflow also runs every Sunday at 6 PM Central Standard Time. GitHub schedules in UTC, so it runs at 7 PM during daylight time. It can start a few minutes late. You can also start it from the **Actions** tab with **Run workflow** on `main`.
+
+These runs tag the newest commit on `main` and publish it. They pick the next patch version, such as `v1.0.4` after `v1.0.3`. The first one is `v1.0.0`. Type a tag to choose a minor, major or candidate version instead. If `main` already has a release tag, the scheduled run does nothing. Every release is public right away, so keep `main` ready to ship.
+
+## Check a published release
+
+Check the release points to the expected commit. Compare the downloaded ZIP checksum with a dry run. Edit the generated notes for clarity, remove duplicates and include migration steps. If a release has a problem, ship a fix in a new version. If the workflow fails, inspect the job log and any leftover draft before retrying. Users can [roll back](README.md#update-or-roll-back) to a previous clean ZIP.

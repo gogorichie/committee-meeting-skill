@@ -1,4 +1,4 @@
-"""Build a reviewed skill from Git. Only --draft can write to GitHub."""
+"""Build a reviewed skill from Git. Only --draft or --publish can write to GitHub."""
 
 import argparse
 import hashlib
@@ -112,6 +112,18 @@ def notes(revision, previous):
     return "\n".join(lines) + "\n"
 
 
+def next_tag(revision):
+    """Return the tag for a scheduled release, or None if the revision is already tagged."""
+    if any(VERSION.fullmatch(t) for t in git("tag", "--points-at", revision).splitlines()):
+        return None
+    finals = [t for t in git("tag", "--list", "v*").splitlines()
+              if VERSION.fullmatch(t) and "-rc." not in t]
+    if not finals:
+        return "v1.0.0"
+    major, minor, patch = max(tuple(map(int, t[1:].split("."))) for t in finals)
+    return f"v{major}.{minor}.{patch + 1}"
+
+
 def gh(*args):
     return subprocess.check_output(["gh", *args], text=True)
 
@@ -126,7 +138,7 @@ def releases():
         page += 1
 
 
-def draft(tag, revision, archive, note_file, existing):
+def draft(tag, revision, archive, note_file, existing, publish=False):
     if existing:
         if not existing["draft"]:
             print("Release is already published. Leaving it unchanged.")
@@ -137,13 +149,17 @@ def draft(tag, revision, archive, note_file, existing):
             if asset["name"] == archive.name:
                 if asset["state"] != "uploaded":
                     raise ValueError("Inspect the unfinished upload before retrying")
-                print("Draft and asset already exist. Leaving them unchanged.")
-                return
-        # Resume a failed upload without replacing notes or other assets.
-        gh("release", "upload", tag, str(archive), "--repo", REPO)
+                break
+        else:
+            # Resume a failed upload without replacing notes or other assets.
+            gh("release", "upload", tag, str(archive), "--repo", REPO)
+        if publish:
+            gh("release", "edit", tag, "--repo", REPO, "--draft=false")
+        else:
+            print("Draft and asset exist. Leaving the draft for review.")
         return
-    args = ["release", "create", tag, str(archive), "--repo", REPO, "--draft",
-            "--verify-tag", "--target", revision, "--title", f"Committee Meeting Skill {tag}",
+    args = ["release", "create", tag, str(archive), "--repo", REPO,
+            *([] if publish else ["--draft"]), "--verify-tag", "--target", revision, "--title", f"Committee Meeting Skill {tag}",
             "--notes-file", str(note_file)]
     if "-rc." in tag:
         args.append("--prerelease")
@@ -152,18 +168,25 @@ def draft(tag, revision, archive, note_file, existing):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("tag", help="vMAJOR.MINOR.PATCH or vMAJOR.MINOR.PATCH-rc.N")
+    parser.add_argument("tag", nargs="?", help="vMAJOR.MINOR.PATCH or vMAJOR.MINOR.PATCH-rc.N")
     parser.add_argument("--output", type=Path, default=Path("output"))
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--draft", action="store_true", help="Create a draft for a pushed tag")
+    mode.add_argument("--publish", action="store_true", help="Publish a release for a pushed tag")
     mode.add_argument("--previous", help="Previous release tag for a local dry run")
+    mode.add_argument("--next", action="store_true",
+                      help="Print the next patch tag for HEAD, or nothing if HEAD is tagged")
     args = parser.parse_args()
+    if args.next:
+        print(next_tag(git("rev-parse", "HEAD")) or "")
+        return
+    online = args.draft or args.publish
     if not VERSION.fullmatch(args.tag):
         parser.error("Invalid release tag")
     revision = git("rev-parse", "HEAD")
     previous = args.previous
     existing = None
-    if args.draft:
+    if online:
         if git("rev-parse", f"refs/tags/{args.tag}^{{commit}}") != revision:
             parser.error("Tag does not point to HEAD")
         subprocess.run(["git", "merge-base", "--is-ancestor", revision, "origin/main"], check=True)
@@ -184,8 +207,8 @@ def main():
     note_file = archive.with_suffix(".md")
     note_file.write_text(notes(revision, previous))
     print(f"{revision}\n{hashlib.sha256(archive.read_bytes()).hexdigest()}  {archive}\n{note_file}")
-    if args.draft:
-        draft(args.tag, revision, archive, note_file, existing)
+    if online:
+        draft(args.tag, revision, archive, note_file, existing, args.publish)
 
 
 if __name__ == "__main__":

@@ -11,6 +11,7 @@
 - Compare meetings, track unfinished work and draft the next agenda from approved records.
 - Try the skill with fictional meetings and check results before using real records.
 - Build a versioned ZIP and prepare draft release notes from Git history.
+- Publish a release every Sunday at 6 PM Central time, or on demand from the Actions tab.
 
 ## Entry format
 
